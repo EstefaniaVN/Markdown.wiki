@@ -19,6 +19,6 @@
 
 - The Lord of the Rings 
 
-* the Hobbit
+* The Hobbit
 
 + No se xD
