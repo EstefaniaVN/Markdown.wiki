@@ -1,3 +1,1 @@
-![Gollum](https://www.google.es/url?sa=i&source=images&cd=&cad=rja&uact=8&ved=2ahUKEwiom9CwsdTeAhUIdxoKHXgDDBcQjRx6BAgBEAU&url=https%3A%2F%2Fwww.wetanz.com%2Fshop%2Ffigures%2Fmasters-collection-gollum&psig=AOvVaw3MJfLpfHWCm48Q2gnVOZUU&ust=1542302146404675)
-
-![](https://www.google.es/url?sa=i&source=images&cd=&cad=rja&uact=8&ved=2ahUKEwjoqPDPsdTeAhUQUhoKHei6AGEQjRx6BAgBEAU&url=https%3A%2F%2Fgaleri.uludagsozluk.com%2Fr%2Fangelina-jolie-ye-benzemek-i%25C3%25A7in-estetik-olan-kad%25C4%25B1n-1588150%2F&psig=AOvVaw3MJfLpfHWCm48Q2gnVOZUU&ust=1542302146404675)
+![](https://galeri14.uludagsozluk.com/856/angelina-jolie-ye-benzemek-icin-estetik-olan-kadin_1588150.jpg)
