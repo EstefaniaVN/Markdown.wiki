@@ -10,3 +10,10 @@
 ![](https://res.cloudinary.com/jerrick/image/upload/f_auto,fl_progressive,q_auto,c_fit,w_620/gkclufo1h3qrewl4kbpf)
 
 
+
+   *NewGuyOceanilloShowedme*
+[#Joji#][(https://www.youtube.com/watch?v=K3Qzzggn--s&start_radio=1&list=RDK3Qzzggn--s)]
+
+
+
+
