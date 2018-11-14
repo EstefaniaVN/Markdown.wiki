@@ -13,6 +13,8 @@
 
    *NewGuyOceanilloShowedme*
 [#Joji -SLOW DANCING IN THE DARK#](https://www.youtube.com/watch?v=K3Qzzggn--s&start_radio=1&list=RDK3Qzzggn--s)
+   *Regular Show*
+[#Regular Show Funny Momnets#](https://www.youtube.com/watch?v=tAEne3zbFFE)
 
 
 
@@ -22,3 +24,7 @@
 * The Hobbit
 
 + No se xD
+
+
+
+
